@@ -1,0 +1,6 @@
+{
+  "name": "Books and Paws Lahore",
+  "description": "Cozy literary and pet hybrid cafe concept in Lahore featuring books, pet essentials, cafe bookings, local delivery, and AI matchmaker suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
